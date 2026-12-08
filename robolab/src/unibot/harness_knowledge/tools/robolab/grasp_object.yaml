@@ -1,0 +1,13 @@
+tool: grasp_object
+capability: grasp
+purpose: Uses a depth-based grasp service to approach, close once, lift and hold a selected visible object.
+use_when: a visible object has a clear interior point and bounding rectangle for the depth-based grasp service
+avoid_when: the selection is occluded or the trial's one grasp attempt has already closed
+proves: the selected candidate and execution outcome
+not_proof: successful pickup or retention; verify the new images and measured state
+how: Send object, camera, bbox_xyxy and point_xy; coordinates are 0-1000 in that camera's image. Begin with
+  the gripper fully open. Correct a rejected selection before motion. After a close, obey the one-attempt
+  trial rule even if execution fails. The service supplies its own motion routine.
+limits: []
+errors:
+  rejected: Read the reason and correct the visible selection before retrying; do not repeat a closed attempt.
