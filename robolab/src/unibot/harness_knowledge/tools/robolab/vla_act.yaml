@@ -1,0 +1,26 @@
+tool: vla_act
+capability: delegate
+purpose: Hands control to a learned action policy with a short instruction.
+use_when: a contact-rich step is too hard to measure for analytic moves
+avoid_when: analytic tools do the step reliably, or the policy has failed it twice
+proves: the trace and events (closures, slips, contact)
+not_proof: success; check the outcome yourself
+how: Instruct it as a person would, with the whole action in plain words (verb, object, destination), and start
+  it from a pose with the target in view. Rewording alone rarely fixes a failure; change the start pose or the request.
+limits:
+- text: max_s from {v[0]} to {v[1]} robot seconds, stopping early at a grasp or release if asked
+  v:
+  - 2
+  - 20
+  modes:
+  - v3
+  source:
+    schema: max_s
+- text: 1 to {v} chunks per call
+  v: 4
+  modes:
+  - v1
+  - v2
+  source:
+    schema: max_chunks
+errors: {}

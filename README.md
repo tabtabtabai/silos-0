@@ -11,7 +11,7 @@ robot data.
 | Directory | Benchmark | Status |
 |---|---|---|
 | [`molmospaces/`](molmospaces/) | [MolmoSpaces](https://github.com/allenai/molmospaces) (Ai2, MuJoCo, DROID Franka) | code and run instructions here |
-| `robolab/` | [RoboLab](https://github.com/NVlabs/RoboLab) (NVIDIA, Isaac Lab) | not yet moved here |
+| [`robolab/`](robolab/) | [RoboLab](https://github.com/NVlabs/RoboLab) (NVIDIA, Isaac Lab) | code and run instructions here |
 
 ## Results
 
@@ -23,7 +23,7 @@ The same planner prompt and tools produced both scores.
 | RoboLab, 120 tasks × 10 episodes (benchmark version 1.1) | 1,200 | **89.2% success** (1,070/1,200), 90.4% mean progress |
 
 RoboLab recordings, videos and logs for every episode are at
-[vasinwr/robolab-sol200-flagshipv3b-120x10](https://huggingface.co/datasets/vasinwr/robolab-sol200-flagshipv3b-120x10)
+[TabTabTab/robolab-silos-0](https://huggingface.co/datasets/TabTabTab/robolab-silos-0)
 (RoboLab revision `ad45d4f`, official environments 0–9, native task scoring).
 
 MolmoSpaces by benchmark, from the entry at

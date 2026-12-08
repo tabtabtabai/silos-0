@@ -1,0 +1,422 @@
+{
+  "src/unibot/robolab/config.py": {
+    "revision": "024b0347f85917fea4625659f2b40e919bfc2b3d",
+    "path": "src/unibot/robolab/config.py",
+    "source_sha256": "fdfdd034bd340d28ec8c20d659525321317168a373ea845fa6977f0219bd43eb",
+    "public_sha256": "d2679818d4cb2d74f9cdd58d0233db43689a1527e5eef098da82eae0c7dd9fb1",
+    "modified_for_public_package": true
+  },
+  "src/unibot/robolab/geometry.py": {
+    "revision": "024b0347f85917fea4625659f2b40e919bfc2b3d",
+    "path": "src/unibot/robolab/geometry.py",
+    "source_sha256": "71e5540f1238102cdbd15c7bae9280b18244c5c2c81e8465fe9325bf877416a3",
+    "public_sha256": "71e5540f1238102cdbd15c7bae9280b18244c5c2c81e8465fe9325bf877416a3",
+    "modified_for_public_package": false
+  },
+  "src/unibot/robolab/kinematics.py": {
+    "revision": "024b0347f85917fea4625659f2b40e919bfc2b3d",
+    "path": "src/unibot/robolab/kinematics.py",
+    "source_sha256": "3207b99e511c8fdae57150797f4afb0fb3af2784a26d41ac52f89e0bda1628ba",
+    "public_sha256": "3207b99e511c8fdae57150797f4afb0fb3af2784a26d41ac52f89e0bda1628ba",
+    "modified_for_public_package": false
+  },
+  "src/unibot/robolab/live.py": {
+    "revision": "024b0347f85917fea4625659f2b40e919bfc2b3d",
+    "path": "src/unibot/robolab/live.py",
+    "source_sha256": "bec585000b98ae0d88684c492c51bb7885b55a903ca7de185ff9c40b02cab51f",
+    "public_sha256": "94b8a3861e84964e3c570c5a7e3fdf87c6e9e3b1287b08dda3d04f9d74b8f6fa",
+    "modified_for_public_package": true
+  },
+  "src/unibot/robolab/locator.py": {
+    "revision": "024b0347f85917fea4625659f2b40e919bfc2b3d",
+    "path": "src/unibot/robolab/locator.py",
+    "source_sha256": "7b58d2f79832b5b125c3a69adad717f73f5ab0cb9ed84818c1acb837b6325345",
+    "public_sha256": "7b58d2f79832b5b125c3a69adad717f73f5ab0cb9ed84818c1acb837b6325345",
+    "modified_for_public_package": false
+  },
+  "src/unibot/robolab/planner.py": {
+    "revision": "024b0347f85917fea4625659f2b40e919bfc2b3d",
+    "path": "src/unibot/robolab/planner.py",
+    "source_sha256": "a8a9e5c880e466acbfae26814d7aa33bc89222bcbeb9c2dab641948b8bb531f5",
+    "public_sha256": "06d0e5fbdb870009e2ac0b50aca19811d4d831f30ac1d13cfbdfc743404a2338",
+    "modified_for_public_package": true
+  },
+  "src/unibot/robolab/policy.py": {
+    "revision": "024b0347f85917fea4625659f2b40e919bfc2b3d",
+    "path": "src/unibot/robolab/policy.py",
+    "source_sha256": "5b97b8c575aadd5657367e3e9f78e62af94865997ce6f514f74dbf0ececc73b9",
+    "public_sha256": "81d9581963fd45098fbac21048d1cb5fe5fda0215f1bab5e3c6724abaa5889f8",
+    "modified_for_public_package": true
+  },
+  "src/unibot/robolab/server.py": {
+    "revision": "024b0347f85917fea4625659f2b40e919bfc2b3d",
+    "path": "src/unibot/robolab/server.py",
+    "source_sha256": "6ff07cad99836fbbaaed4c0cc7b016cc544200498b2828ff7dd5f5e862e4d8fb",
+    "public_sha256": "519f7f605288ee60fb4456683cc3b3e434d2a95ee54c8a438e28b8a75188a8a6",
+    "modified_for_public_package": true
+  },
+  "src/unibot/robolab/wire.py": {
+    "revision": "024b0347f85917fea4625659f2b40e919bfc2b3d",
+    "path": "src/unibot/robolab/wire.py",
+    "source_sha256": "f21585c80aba36b68de408713f28eee3ee118a97f23cea74afd31639314eb4a7",
+    "public_sha256": "f21585c80aba36b68de408713f28eee3ee118a97f23cea74afd31639314eb4a7",
+    "modified_for_public_package": false
+  },
+  "src/unibot/robolab/droid_kinematics.json": {
+    "revision": "024b0347f85917fea4625659f2b40e919bfc2b3d",
+    "path": "src/unibot/robolab/droid_kinematics.json",
+    "source_sha256": "c46d6d55ea2f9f3d2c6bbe2dfe060b5dcfa587f1b8b7666b92ad9421005628dc",
+    "public_sha256": "c46d6d55ea2f9f3d2c6bbe2dfe060b5dcfa587f1b8b7666b92ad9421005628dc",
+    "modified_for_public_package": false
+  },
+  "src/unibot/orchestrator/harness/planner.py": {
+    "revision": "024b0347f85917fea4625659f2b40e919bfc2b3d",
+    "path": "src/unibot/orchestrator/harness/planner.py",
+    "source_sha256": "6eac7552d7f8a6b3594fabe75db2dbe705f700d538f645e6445c15b45314abf1",
+    "public_sha256": "0ab2246209bd5dd7934440cf1729f276a4ae21eeca9325913c627afd20c63dc6",
+    "modified_for_public_package": true
+  },
+  "src/unibot/policies/llm_policy.py": {
+    "revision": "024b0347f85917fea4625659f2b40e919bfc2b3d",
+    "path": "src/unibot/policies/llm_policy.py",
+    "source_sha256": "738ee9b17e94ffffecad6814f992a68ddeff21b474e3075d7efceef8758f36a1",
+    "public_sha256": "b14ef4dfb6d020d5af8cea011ee307df4d8465a557402d769522ca424b3569d6",
+    "modified_for_public_package": true
+  },
+  "src/unibot/harness_knowledge/notes/core/k01-keep-working.md": {
+    "revision": "024b0347f85917fea4625659f2b40e919bfc2b3d",
+    "path": "src/unibot/harness_knowledge/notes/core/k01-keep-working.md",
+    "source_sha256": "e236daf1d29ccb39ee7f806e1a5713d584ee3af0daeb8b15adafc2ae46f9a33a",
+    "public_sha256": "e6dfc8aded76c52e0db9044dbacf734a496ccce7a60a050fe662d369a215bdfc",
+    "modified_for_public_package": true
+  },
+  "src/unibot/harness_knowledge/notes/core/k02-pace-meter.md": {
+    "revision": "024b0347f85917fea4625659f2b40e919bfc2b3d",
+    "path": "src/unibot/harness_knowledge/notes/core/k02-pace-meter.md",
+    "source_sha256": "4b458e9ecc89a2d13dd0abcc8fc455856bc579e1fc380dbd416cc93406ba3939",
+    "public_sha256": "12e1f6bc706f7380565da40f1536ba53ecd3f4f9c4143795d358caa5833d312f",
+    "modified_for_public_package": true
+  },
+  "src/unibot/harness_knowledge/notes/core/k02b-pace-count.md": {
+    "revision": "024b0347f85917fea4625659f2b40e919bfc2b3d",
+    "path": "src/unibot/harness_knowledge/notes/core/k02b-pace-count.md",
+    "source_sha256": "bd163c597db0d4ca292125c65197dd066006111f8f749df511d99960b142c331",
+    "public_sha256": "e0f51e5fabec92071788649c061ab64aba68b577e23216e864c20d1105a683ed",
+    "modified_for_public_package": true
+  },
+  "src/unibot/harness_knowledge/notes/core/k03-cycle.md": {
+    "revision": "024b0347f85917fea4625659f2b40e919bfc2b3d",
+    "path": "src/unibot/harness_knowledge/notes/core/k03-cycle.md",
+    "source_sha256": "25fcf2688af91d8e4bb536e119421d2a2a4ce141cada5139790a419b06ee52b0",
+    "public_sha256": "34df2963cc21a313bca1f2d213ce4890bafec5b5ab3aceb43724535334e48710",
+    "modified_for_public_package": true
+  },
+  "src/unibot/harness_knowledge/notes/core/k04-evidence.md": {
+    "revision": "024b0347f85917fea4625659f2b40e919bfc2b3d",
+    "path": "src/unibot/harness_knowledge/notes/core/k04-evidence.md",
+    "source_sha256": "f5fd8d509b5242fc1f925fb2e03f935d543d73ad4c5f58b7fb87c54627adf157",
+    "public_sha256": "a91782d1c0b3d7b0026edc6e557527af7047ca05910787b0d5a2d054e2056e9b",
+    "modified_for_public_package": true
+  },
+  "src/unibot/harness_knowledge/notes/core/k05-preconditions.md": {
+    "revision": "024b0347f85917fea4625659f2b40e919bfc2b3d",
+    "path": "src/unibot/harness_knowledge/notes/core/k05-preconditions.md",
+    "source_sha256": "7edbc778665ffcbc3d3decb5d1dbd1ed7d8e31365e0c8660a25923b9bdf66144",
+    "public_sha256": "7b951f5384531692d720185750ae64303e3875455f7122920ffdc416c4475aa4",
+    "modified_for_public_package": true
+  },
+  "src/unibot/harness_knowledge/notes/core/k06-errors.md": {
+    "revision": "024b0347f85917fea4625659f2b40e919bfc2b3d",
+    "path": "src/unibot/harness_knowledge/notes/core/k06-errors.md",
+    "source_sha256": "2cad878788148e1df934beccc4a249ab2190c53c72ae8de0b9f94911f1897432",
+    "public_sha256": "b06771d391659f1a1b8415893e4da444dccc9d34b2413ab0d373aff9be8c43fb",
+    "modified_for_public_package": true
+  },
+  "src/unibot/harness_knowledge/notes/core/k07-retry-ladder.md": {
+    "revision": "024b0347f85917fea4625659f2b40e919bfc2b3d",
+    "path": "src/unibot/harness_knowledge/notes/core/k07-retry-ladder.md",
+    "source_sha256": "76dc0c812a2bffb50a05a606a4d667dba387d47e309e4502509bca67e614c2a9",
+    "public_sha256": "e515776b0b4096e57ad622d51f66f97439bcd8ffdecb4df6105006dcd2331eda",
+    "modified_for_public_package": true
+  },
+  "src/unibot/harness_knowledge/notes/core/k08-efficiency.md": {
+    "revision": "024b0347f85917fea4625659f2b40e919bfc2b3d",
+    "path": "src/unibot/harness_knowledge/notes/core/k08-efficiency.md",
+    "source_sha256": "7932f0e8b4549623574dbb6800e9520cb21b7eb115add02a35d4f81d1d5035f3",
+    "public_sha256": "d08cd865cb88e24a5f1b61eb17c5274954d3642145bafe50d5b304088c3687cc",
+    "modified_for_public_package": true
+  },
+  "src/unibot/harness_knowledge/notes/core/k08c-efficiency.md": {
+    "revision": "024b0347f85917fea4625659f2b40e919bfc2b3d",
+    "path": "src/unibot/harness_knowledge/notes/core/k08c-efficiency.md",
+    "source_sha256": "ff34612f1100bcf8c7bc67a693a69aa405ee101cde50f0550ca3a00d854b6fd8",
+    "public_sha256": "c009e39ca0b3ead7755fa321f35975604e8a2872e9ac185417ab768ac720cd54",
+    "modified_for_public_package": true
+  },
+  "src/unibot/harness_knowledge/notes/core/k09-finish.md": {
+    "revision": "024b0347f85917fea4625659f2b40e919bfc2b3d",
+    "path": "src/unibot/harness_knowledge/notes/core/k09-finish.md",
+    "source_sha256": "def288d0a90ce8c7077be33ee22c1a51dff405353c7b5bf93334304a05b64db3",
+    "public_sha256": "7f7b9c202eaf91b0d67277ce1e7adad038e480336edce8fdd711579399e94e33",
+    "modified_for_public_package": true
+  },
+  "src/unibot/harness_knowledge/notes/core/k09c-finish.md": {
+    "revision": "024b0347f85917fea4625659f2b40e919bfc2b3d",
+    "path": "src/unibot/harness_knowledge/notes/core/k09c-finish.md",
+    "source_sha256": "3a8ca9ed0343f43306ce237f172fce92480b8d4a8e2088d9e84106bc895d4497",
+    "public_sha256": "80366295807b5dde0f9649cc984fd9fee5f5ea1648694338766a3c26a07ae687",
+    "modified_for_public_package": true
+  },
+  "src/unibot/harness_knowledge/notes/manipulation/m01-grip-height.md": {
+    "revision": "024b0347f85917fea4625659f2b40e919bfc2b3d",
+    "path": "src/unibot/harness_knowledge/notes/manipulation/m01-grip-height.md",
+    "source_sha256": "88e7ce0f6bd30445f9bb0d85c9577002dc7c35d0a19cc6335b342c727cf31f32",
+    "public_sha256": "0a9d4ec39661ef83083fddc92fd754d09784b32930cff423af2e67d257eaa6b4",
+    "modified_for_public_package": true
+  },
+  "src/unibot/harness_knowledge/notes/manipulation/m02-grip-by-shape.md": {
+    "revision": "024b0347f85917fea4625659f2b40e919bfc2b3d",
+    "path": "src/unibot/harness_knowledge/notes/manipulation/m02-grip-by-shape.md",
+    "source_sha256": "dd8a6b298e58580b010c81fb69529ce34c0a18eb40ed1d5a1baef87b327049e3",
+    "public_sha256": "65f7f3abe6556eace95078461f4ec7c6f1929d727ddd327fe548c1bb3e08bdd9",
+    "modified_for_public_package": true
+  },
+  "src/unibot/harness_knowledge/notes/manipulation/m02c-grip-by-shape.md": {
+    "revision": "024b0347f85917fea4625659f2b40e919bfc2b3d",
+    "path": "src/unibot/harness_knowledge/notes/manipulation/m02c-grip-by-shape.md",
+    "source_sha256": "0b9a3bda8af138497962156f912347ff09cb6ebc703f0278f36fc619e11292cf",
+    "public_sha256": "134f01a970375d11d088a69f295ebe369cf106145c0f1e6aa7d6b493b7702694",
+    "modified_for_public_package": true
+  },
+  "src/unibot/harness_knowledge/notes/manipulation/m03-thin-flat.md": {
+    "revision": "024b0347f85917fea4625659f2b40e919bfc2b3d",
+    "path": "src/unibot/harness_knowledge/notes/manipulation/m03-thin-flat.md",
+    "source_sha256": "b0cda0601863c5bac6d47a192331c1880c29b6611ee596912eff74600d31ff84",
+    "public_sha256": "d8657ec1a6b2b98eb74ed1d466807aa6b526f687a3ca07d4eaf42bfa7be1d7b1",
+    "modified_for_public_package": true
+  },
+  "src/unibot/harness_knowledge/notes/manipulation/m04-containers-crowds.md": {
+    "revision": "024b0347f85917fea4625659f2b40e919bfc2b3d",
+    "path": "src/unibot/harness_knowledge/notes/manipulation/m04-containers-crowds.md",
+    "source_sha256": "3a61b766bb459c8cdf8f94018209d27077b95ec04d2e5924b64d17d6bc8c3429",
+    "public_sha256": "f8d5d0a91212ca992cbec8d8bc8bcf3e060a3fc6a816d754892f295952c2caa4",
+    "modified_for_public_package": true
+  },
+  "src/unibot/harness_knowledge/notes/manipulation/m04c-containers-holders.md": {
+    "revision": "024b0347f85917fea4625659f2b40e919bfc2b3d",
+    "path": "src/unibot/harness_knowledge/notes/manipulation/m04c-containers-holders.md",
+    "source_sha256": "70ec5f1568376f6cc2f4fefdb6667f30494e7f3ac06c9fcb0b3085a81a276612",
+    "public_sha256": "fe77c044e8cf2711e704fdb1b9dfce11e2360ba1651e22de6a485571068f64bb",
+    "modified_for_public_package": true
+  },
+  "src/unibot/harness_knowledge/notes/manipulation/m05-diagnose-grasp.md": {
+    "revision": "024b0347f85917fea4625659f2b40e919bfc2b3d",
+    "path": "src/unibot/harness_knowledge/notes/manipulation/m05-diagnose-grasp.md",
+    "source_sha256": "ed163bbec4c821309b08c8220453d4de626f9f05be8fe20096ee1ef7801042cd",
+    "public_sha256": "d578512f179465197358ea259b3b2656d9e79ccb42f16f5e7bceca63375d0e6f",
+    "modified_for_public_package": true
+  },
+  "src/unibot/harness_knowledge/notes/manipulation/m06-test-lift.md": {
+    "revision": "024b0347f85917fea4625659f2b40e919bfc2b3d",
+    "path": "src/unibot/harness_knowledge/notes/manipulation/m06-test-lift.md",
+    "source_sha256": "07e221da5153fcd71503c753572b47a0945bc83fbe538f1e5337ff87c3918f03",
+    "public_sha256": "77f23366b12fe258ea666a7b0cacc47c21d59a800c5238e19018707937e2937d",
+    "modified_for_public_package": true
+  },
+  "src/unibot/harness_knowledge/notes/manipulation/m06c-test-lift.md": {
+    "revision": "024b0347f85917fea4625659f2b40e919bfc2b3d",
+    "path": "src/unibot/harness_knowledge/notes/manipulation/m06c-test-lift.md",
+    "source_sha256": "93b2ab91c601a024d98235495ea8ec2216d3bc5ad4f02d470e0566b5ec4ecc4e",
+    "public_sha256": "7655ce0e60808501442fa68b6d02df854b992738862ddfefb904a2fa536aebf2",
+    "modified_for_public_package": true
+  },
+  "src/unibot/harness_knowledge/notes/manipulation/m07-placing.md": {
+    "revision": "024b0347f85917fea4625659f2b40e919bfc2b3d",
+    "path": "src/unibot/harness_knowledge/notes/manipulation/m07-placing.md",
+    "source_sha256": "f09dc2b09770de0bb9fd47f7e6864bdff32101462fa6ec308bac9ef6f90b121b",
+    "public_sha256": "9d2a93e2babe04180c414f8f92ce2ee2bafe7df10e54047df3908ee59adc58eb",
+    "modified_for_public_package": true
+  },
+  "src/unibot/harness_knowledge/notes/manipulation/m07c-placing.md": {
+    "revision": "024b0347f85917fea4625659f2b40e919bfc2b3d",
+    "path": "src/unibot/harness_knowledge/notes/manipulation/m07c-placing.md",
+    "source_sha256": "d0a243391c9f2c75a69c18eb40af09fdd3a811b7e24bf6f090b27508ca620dc9",
+    "public_sha256": "13002a094511bffdbae49dc8b30e535ad165c49159d7402e5d4c5e39c23463be",
+    "modified_for_public_package": true
+  },
+  "src/unibot/harness_knowledge/notes/manipulation/m08-carry.md": {
+    "revision": "024b0347f85917fea4625659f2b40e919bfc2b3d",
+    "path": "src/unibot/harness_knowledge/notes/manipulation/m08-carry.md",
+    "source_sha256": "751aa20128dae90addc83546c2a454aad52c2b4f1d58436238c26fe5d82348a4",
+    "public_sha256": "cb7351ebb446bd670600c5252859d343ea4608ed0f6d5550237ef5c6cf6db5c7",
+    "modified_for_public_package": true
+  },
+  "src/unibot/harness_knowledge/notes/manipulation/m09-carry.md": {
+    "revision": "024b0347f85917fea4625659f2b40e919bfc2b3d",
+    "path": "src/unibot/harness_knowledge/notes/manipulation/m09-carry.md",
+    "source_sha256": "ee579b4a17e723cb2e3adb2a3538ec415e70431dbf3e74305f42e8a2f784feae",
+    "public_sha256": "38a8366a58cb7594e864cd2113608abe8dffac7d9b451b6b24026f5324b610d6",
+    "modified_for_public_package": true
+  },
+  "src/unibot/harness_knowledge/notes/manipulation/m10-read-closure.md": {
+    "revision": "024b0347f85917fea4625659f2b40e919bfc2b3d",
+    "path": "src/unibot/harness_knowledge/notes/manipulation/m10-read-closure.md",
+    "source_sha256": "ebbe82802cccad503e0f3a8659fb75c848b2749837032704adf15f39cdff2b33",
+    "public_sha256": "1cef281205fe1c27a5d42190c18e245cebc9e36f17448fe404200a5b6ac23dc8",
+    "modified_for_public_package": true
+  },
+  "src/unibot/harness_knowledge/notes/manipulation/m11-sideways-openings.md": {
+    "revision": "024b0347f85917fea4625659f2b40e919bfc2b3d",
+    "path": "src/unibot/harness_knowledge/notes/manipulation/m11-sideways-openings.md",
+    "source_sha256": "fdeecbbaac48e354a0cc448616015c7fb5611a217f6c3cc3636b8193534c7a44",
+    "public_sha256": "0bff321005052d3e4f7ef5da2eb807e8769e25fa77934e40285868a9802fae0c",
+    "modified_for_public_package": true
+  },
+  "src/unibot/harness_knowledge/notes/manipulation/m12-tip-out.md": {
+    "revision": "024b0347f85917fea4625659f2b40e919bfc2b3d",
+    "path": "src/unibot/harness_knowledge/notes/manipulation/m12-tip-out.md",
+    "source_sha256": "dd1a9305ed907a49a4f7219078d0d514bad5223b96738537123bef55ba240618",
+    "public_sha256": "aa786db51312330ee0e12f7f6a797db1391ae66f1501137748901854e6e255ef",
+    "modified_for_public_package": true
+  },
+  "src/unibot/harness_knowledge/notes/manipulation/m13-roll-over.md": {
+    "revision": "024b0347f85917fea4625659f2b40e919bfc2b3d",
+    "path": "src/unibot/harness_knowledge/notes/manipulation/m13-roll-over.md",
+    "source_sha256": "9a9840aa79623d3beacce727d39f0382a5659ae1130a702a008df04536b48be3",
+    "public_sha256": "8416b40092abb2e4d5af1cc00cccf93b2fc7aed086770d6aae8b31c203ad3724",
+    "modified_for_public_package": true
+  },
+  "src/unibot/harness_knowledge/notes/models/x01-gemini-point-order.md": {
+    "revision": "024b0347f85917fea4625659f2b40e919bfc2b3d",
+    "path": "src/unibot/harness_knowledge/notes/models/x01-gemini-point-order.md",
+    "source_sha256": "d4f036dedd0bcf0ddfe214e32c350dc6096c037ad641ae007de251d27447f6a7",
+    "public_sha256": "5d872dd630cd27dafb7c079f2feedac2e6305def846b3abbabd96535e2cd7212",
+    "modified_for_public_package": true
+  },
+  "src/unibot/harness_knowledge/packet.py": {
+    "revision": "024b0347f85917fea4625659f2b40e919bfc2b3d",
+    "path": "src/unibot/harness_knowledge/packet.py",
+    "source_sha256": "696f3bb8aae04e52075d814093be757917ab396fabf25b713328c7f5a1e8a7af",
+    "public_sha256": "696f3bb8aae04e52075d814093be757917ab396fabf25b713328c7f5a1e8a7af",
+    "modified_for_public_package": false
+  },
+  "src/unibot/harness_knowledge/robots/droid-franka-2f85.yaml": {
+    "revision": "024b0347f85917fea4625659f2b40e919bfc2b3d",
+    "path": "src/unibot/harness_knowledge/robots/droid-franka-2f85.yaml",
+    "source_sha256": "0cadeddb4b40e2ed4ebc5dd200757766df06b503b5d0ea268d61ce7a325c1f39",
+    "public_sha256": "0cadeddb4b40e2ed4ebc5dd200757766df06b503b5d0ea268d61ce7a325c1f39",
+    "modified_for_public_package": false
+  },
+  "src/unibot/harness_knowledge/tools/robolab/descend.yaml": {
+    "revision": "024b0347f85917fea4625659f2b40e919bfc2b3d",
+    "path": "src/unibot/harness_knowledge/tools/robolab/descend.yaml",
+    "source_sha256": "debac37e8eab048f9c7cfff6d69b6a34fa95c35c9814db332c3631c3c43b3b1a",
+    "public_sha256": "debac37e8eab048f9c7cfff6d69b6a34fa95c35c9814db332c3631c3c43b3b1a",
+    "modified_for_public_package": false
+  },
+  "src/unibot/harness_knowledge/tools/robolab/done.yaml": {
+    "revision": "024b0347f85917fea4625659f2b40e919bfc2b3d",
+    "path": "src/unibot/harness_knowledge/tools/robolab/done.yaml",
+    "source_sha256": "5fe07b1475d05bef8d3bd6530183bd66d6db912c9200058d9e7b0f7978edffc8",
+    "public_sha256": "5fe07b1475d05bef8d3bd6530183bd66d6db912c9200058d9e7b0f7978edffc8",
+    "modified_for_public_package": false
+  },
+  "src/unibot/harness_knowledge/tools/robolab/grasp_object.yaml": {
+    "revision": "024b0347f85917fea4625659f2b40e919bfc2b3d",
+    "path": "src/unibot/harness_knowledge/tools/robolab/grasp_object.yaml",
+    "source_sha256": "bbbb77efbbd269470ac88e7e53b2c77ee948d86ce53f6b2c10a90952267fd47d",
+    "public_sha256": "bbbb77efbbd269470ac88e7e53b2c77ee948d86ce53f6b2c10a90952267fd47d",
+    "modified_for_public_package": false
+  },
+  "src/unibot/harness_knowledge/tools/robolab/hold.yaml": {
+    "revision": "024b0347f85917fea4625659f2b40e919bfc2b3d",
+    "path": "src/unibot/harness_knowledge/tools/robolab/hold.yaml",
+    "source_sha256": "0a9365e63975d5b265522fb138b50f666525bc8f4bee14e19ede766a854fcbbc",
+    "public_sha256": "0a9365e63975d5b265522fb138b50f666525bc8f4bee14e19ede766a854fcbbc",
+    "modified_for_public_package": false
+  },
+  "src/unibot/harness_knowledge/tools/robolab/locate.yaml": {
+    "revision": "024b0347f85917fea4625659f2b40e919bfc2b3d",
+    "path": "src/unibot/harness_knowledge/tools/robolab/locate.yaml",
+    "source_sha256": "901994cc488cd80144b0c45973a411031d5089e2356f38f45227e990bbbcd74d",
+    "public_sha256": "901994cc488cd80144b0c45973a411031d5089e2356f38f45227e990bbbcd74d",
+    "modified_for_public_package": false
+  },
+  "src/unibot/harness_knowledge/tools/robolab/locate_many.yaml": {
+    "revision": "024b0347f85917fea4625659f2b40e919bfc2b3d",
+    "path": "src/unibot/harness_knowledge/tools/robolab/locate_many.yaml",
+    "source_sha256": "1e5b5f981244bc0cd06e4bef019fbcbb0615d8a002de441812bc4146f30a929a",
+    "public_sha256": "1e5b5f981244bc0cd06e4bef019fbcbb0615d8a002de441812bc4146f30a929a",
+    "modified_for_public_package": false
+  },
+  "src/unibot/harness_knowledge/tools/robolab/move_path.yaml": {
+    "revision": "024b0347f85917fea4625659f2b40e919bfc2b3d",
+    "path": "src/unibot/harness_knowledge/tools/robolab/move_path.yaml",
+    "source_sha256": "9b9cefd20e96beb7fcfba3048397d54668a9e7d1482104fcae31deae07402f2e",
+    "public_sha256": "9b9cefd20e96beb7fcfba3048397d54668a9e7d1482104fcae31deae07402f2e",
+    "modified_for_public_package": false
+  },
+  "src/unibot/harness_knowledge/tools/robolab/move_pose.yaml": {
+    "revision": "024b0347f85917fea4625659f2b40e919bfc2b3d",
+    "path": "src/unibot/harness_knowledge/tools/robolab/move_pose.yaml",
+    "source_sha256": "7ce021d39c05a01419d5968fc23b15dffe7f5b6f72c4b45a7fbd9d9a4470ee47",
+    "public_sha256": "7ce021d39c05a01419d5968fc23b15dffe7f5b6f72c4b45a7fbd9d9a4470ee47",
+    "modified_for_public_package": false
+  },
+  "src/unibot/harness_knowledge/tools/robolab/move_to.yaml": {
+    "revision": "024b0347f85917fea4625659f2b40e919bfc2b3d",
+    "path": "src/unibot/harness_knowledge/tools/robolab/move_to.yaml",
+    "source_sha256": "7799baca1bf52656278b9c51d0024b930126ec5c0637f2fd2f107c31e26c58eb",
+    "public_sha256": "7799baca1bf52656278b9c51d0024b930126ec5c0637f2fd2f107c31e26c58eb",
+    "modified_for_public_package": false
+  },
+  "src/unibot/harness_knowledge/tools/robolab/release.yaml": {
+    "revision": "024b0347f85917fea4625659f2b40e919bfc2b3d",
+    "path": "src/unibot/harness_knowledge/tools/robolab/release.yaml",
+    "source_sha256": "abe4d881d297cb86ebf0c0ee57b3bc5bfe34c94e6517ff33e300dacdde0dc37c",
+    "public_sha256": "abe4d881d297cb86ebf0c0ee57b3bc5bfe34c94e6517ff33e300dacdde0dc37c",
+    "modified_for_public_package": false
+  },
+  "src/unibot/harness_knowledge/tools/robolab/set_gripper.yaml": {
+    "revision": "024b0347f85917fea4625659f2b40e919bfc2b3d",
+    "path": "src/unibot/harness_knowledge/tools/robolab/set_gripper.yaml",
+    "source_sha256": "ac1ee53eef7c25eb7b8e0c85f89d63b556dafa991f5469aa7653e25108b1e6dc",
+    "public_sha256": "ac1ee53eef7c25eb7b8e0c85f89d63b556dafa991f5469aa7653e25108b1e6dc",
+    "modified_for_public_package": false
+  },
+  "src/unibot/harness_knowledge/tools/robolab/vla_act.yaml": {
+    "revision": "024b0347f85917fea4625659f2b40e919bfc2b3d",
+    "path": "src/unibot/harness_knowledge/tools/robolab/vla_act.yaml",
+    "source_sha256": "b195bfbe8bc87c70bdfceda975fcab9dda15cca8a3eddcbedb9a08687b056ec6",
+    "public_sha256": "b195bfbe8bc87c70bdfceda975fcab9dda15cca8a3eddcbedb9a08687b056ec6",
+    "modified_for_public_package": false
+  },
+  "client/matrix/client.py": {
+    "revision": "994027b55b663abb9ac48d81caf44e7110197b3b",
+    "path": "sims/robolab/policies/matrix/client.py",
+    "source_sha256": "183e2347be724fa92d355b107ed40868c239bb2e62428a03fa7b86c284f0027a",
+    "public_sha256": "fecbd755ebb175c84c4992d789dd709c6ca9265d4afe5a755b025883d6910024",
+    "modified_for_public_package": true
+  },
+  "client/matrix/run.py": {
+    "revision": "994027b55b663abb9ac48d81caf44e7110197b3b",
+    "path": "sims/robolab/policies/matrix/run.py",
+    "source_sha256": "86c6a5d892c6657332206cda9e50b94cbdda9b2c1671e4ec131ae8789d579f66",
+    "public_sha256": "4c759adf9ca62b54b028f139e16e5a801fd7f509d0fe15f4afdfa40497eb446d",
+    "modified_for_public_package": true
+  },
+  "client/matrix/gripper_physics.py": {
+    "revision": "994027b55b663abb9ac48d81caf44e7110197b3b",
+    "path": "sims/robolab/policies/matrix/gripper_physics.py",
+    "source_sha256": "d2a19661a08efc6781a15d34a58104336e07f9b6fc8411c2cac67b92efb471fc",
+    "public_sha256": "d2a19661a08efc6781a15d34a58104336e07f9b6fc8411c2cac67b92efb471fc",
+    "modified_for_public_package": false
+  },
+  "sims/robolab/client_timing.py": {
+    "revision": "994027b55b663abb9ac48d81caf44e7110197b3b",
+    "path": "sims/robolab/client_timing.py",
+    "source_sha256": "aacbff61546a915f8240cb231a6c7d6bd045558ed795a7b280256deb1843da7a",
+    "public_sha256": "8365f1297c107fb76da96b2cca28452b1796702febc03a8dfe22b7c043daf982",
+    "modified_for_public_package": true
+  }
+}

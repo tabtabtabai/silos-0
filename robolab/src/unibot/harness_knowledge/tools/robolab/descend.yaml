@@ -1,0 +1,20 @@
+tool: descend
+capability: guarded-move
+purpose: Lowers the mount straight down in short steps until resistance or max_m.
+use_when: lowering open fingers to grasp height, or a held object onto a surface
+avoid_when: moving sideways or up
+proves: contact_z, where the arm was held up, and any slip on the way
+not_proof: that the fingers are around the object; contact may be a neighbour or the table
+how: It never opens the gripper. For a tight destination, descend in short calls and look between them.
+limits:
+- text: max_m up to {v} m
+  v: 0.3
+  source:
+    schema: max_m
+- text: about {v} m per step
+  v: 0.02
+  source:
+    const: unibot.robolab.policy:V3_DEFAULTS
+    key: descend_step_m
+errors:
+  unreachable: The next step is out of reach; stop here or approach from a different position.

@@ -1,0 +1,25 @@
+[build-system]
+requires = ["hatchling>=1.26"]
+build-backend = "hatchling.build"
+
+[project]
+name = "silos-0-robolab"
+version = "0.1.0"
+description = "Policy server and RoboLab client for the silos-0 LLM tool-harness policy"
+license = "Apache-2.0"
+requires-python = ">=3.12"
+dependencies = ["numpy==2.5.1", "pillow==12.3.0", "pyyaml==6.0.3", "requests==2.34.2", "msgpack==1.2.1", "websockets==16.1.1",
+                "certifi==2026.7.22", "charset-normalizer==3.5.2", "idna==3.18", "urllib3==2.8.0"]
+
+[project.optional-dependencies]
+test = ["pytest>=8,<10"]
+
+[project.scripts]
+silos-0-robolab-serve = "unibot.submission:main"
+silos-0-robolab-probe = "unibot.probe:main"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/unibot"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
